@@ -1,0 +1,69 @@
+apply plugin: 'com.gradleup.shadow'
+
+architectury {
+    platformSetupLoomIde()
+    fabric()
+}
+
+configurations {
+    common {
+        canBeResolved = true
+        canBeConsumed = false
+    }
+    shadowBundle {
+        canBeResolved = true
+        canBeConsumed = false
+    }
+    compileClasspath.extendsFrom common
+    runtimeClasspath.extendsFrom common
+    developmentFabric.extendsFrom common
+}
+
+dependencies {
+    modImplementation "net.fabricmc:fabric-loader:${rootProject.fabric_loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${rootProject.fabric_api_version}"
+    modImplementation "net.fabricmc:fabric-language-kotlin:${rootProject.fabric_kotlin_version}"
+    modImplementation("com.cobblemon:fabric:${rootProject.cobblemon_version}") {
+        transitive = false
+    }
+
+    modRuntimeOnly "org.graalvm.js:js:${rootProject.graalvm_version}"
+    modRuntimeOnly "org.graalvm.sdk:graal-sdk:${rootProject.graalvm_version}"
+    modRuntimeOnly "org.graalvm.regex:regex:${rootProject.graalvm_version}"
+    modRuntimeOnly "org.graalvm.truffle:truffle-api:${rootProject.graalvm_version}"
+    modRuntimeOnly "com.ibm.icu:icu4j:${rootProject.icu4j_version}"
+    minecraftServerLibraries "com.ibm.icu:icu4j:${rootProject.icu4j_version}"
+
+    common(project(path: ':common', configuration: 'namedElements')) {
+        transitive = false
+    }
+    shadowBundle project(path: ':common', configuration: 'transformProductionFabric')
+}
+
+processResources {
+    def properties = [
+            version              : project.version,
+            mod_id               : rootProject.mod_id,
+            mod_name             : rootProject.mod_name,
+            mod_description      : rootProject.mod_description,
+            mod_author           : rootProject.mod_author,
+            mod_license          : rootProject.mod_license,
+            minecraft_version    : rootProject.minecraft_version,
+            cobblemon_min_version: rootProject.cobblemon_min_version,
+            fabric_loader_version: rootProject.fabric_loader_version,
+            neoforge_version     : rootProject.neoforge_version
+    ]
+    inputs.properties properties
+    filesMatching('fabric.mod.json') {
+        expand properties
+    }
+}
+
+shadowJar {
+    configurations = [project.configurations.shadowBundle]
+    archiveClassifier = 'dev-shadow'
+}
+
+remapJar {
+    inputFile.set shadowJar.archiveFile
+}

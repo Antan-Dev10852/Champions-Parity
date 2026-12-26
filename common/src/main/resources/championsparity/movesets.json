@@ -1,0 +1,359 @@
+{
+  "gliscor": {
+    "remove": [
+      "taunt"
+    ]
+  },
+  "milotic": {
+    "remove": [
+      "calmmind"
+    ]
+  },
+  "greninja": {
+    "remove": [
+      "nastyplot"
+    ]
+  },
+  "blastoise": {
+    "remove": [
+      "scald"
+    ]
+  },
+  "machamp": {
+    "remove": [
+      "fissure"
+    ]
+  },
+  "rotom": {
+    "remove": [
+      "partingshot",
+      "paraboliccharge"
+    ],
+    "add": [
+      "psychup"
+    ]
+  },
+  "gengar": {
+    "remove": [
+      "encore",
+      "shadowsneak"
+    ]
+  },
+  "incineroar": {
+    "remove": [
+      "knockoff",
+      "uturn"
+    ]
+  },
+  "archaludon": {
+    "remove": [
+      "bodypress",
+      "mirrorcoat",
+      "metalburst"
+    ]
+  },
+  "sylveon": {
+    "remove": [
+      "taunt",
+      "irontail"
+    ],
+    "add": [
+      "mysticalfire",
+      "safeguard"
+    ]
+  },
+  "sableye": {
+    "remove": [
+      "partingshot"
+    ],
+    "add": [
+      "payback"
+    ]
+  },
+  "dragonite": {
+    "remove": [
+      "encore",
+      "dualwingbeat",
+      "vacuumwave",
+      "whirlpool"
+    ],
+    "add": [
+      "superpower",
+      "irontail"
+    ]
+  },
+  "tyranitar": {
+    "remove": [
+      "scaleshot",
+      "scorchingsands"
+    ],
+    "add": [
+      "superpower",
+      "irontail"
+    ]
+  },
+  "charizard": {
+    "remove": [
+      "blazekick",
+      "dualwingbeat"
+    ],
+    "add": [
+      "roost",
+      "beatup"
+    ]
+  },
+  "armarouge": {
+    "remove": [
+      "futuresight"
+    ],
+    "add": [
+      "burnup"
+    ]
+  },
+  "pyroar": {
+    "remove": [
+      "earthpower"
+    ]
+  },
+  "overqwil": {
+    "remove": [
+      "mortalspin"
+    ]
+  },
+  "scrafty": {
+    "remove": [
+      "partingshot"
+    ]
+  },
+  "grimmsnarl": {
+    "remove": [
+      "thunderwave"
+    ]
+  },
+  "metagross": {
+    "remove": [
+      "heavyslam",
+      "knockoff"
+    ]
+  },
+  "annihilape": {
+    "remove": [
+      "finalgambit",
+      "pound"
+    ],
+    "add": [
+      "psychup"
+    ]
+  },
+  "gholdengo": {
+    "remove": [
+      "thunderwave"
+    ]
+  },
+  "golisopod": {
+    "remove": [
+      "knockoff"
+    ],
+    "add": [
+      "closecombat",
+      "uturn",
+      "gunkshot"
+    ]
+  },
+  "drampa": {
+    "add": [
+      "roost",
+      "psychup"
+    ]
+  },
+  "scizor": {
+    "add": [
+      "roost"
+    ]
+  },
+  "dragapult": {
+    "add": [
+      "beatup"
+    ]
+  },
+  "hippowdon": {
+    "add": [
+      "superpower"
+    ]
+  },
+  "whimsicott": {
+    "add": [
+      "attract",
+      "safeguard"
+    ]
+  },
+  "ceruledge": {
+    "add": [
+      "burnup"
+    ]
+  },
+  "aegislash": {
+    "add": [
+      "poltergeist",
+      "airslash"
+    ]
+  },
+  "sceptile": {
+    "add": [
+      "earthpower"
+    ]
+  },
+  "swampert": {
+    "add": [
+      "wavecrash"
+    ]
+  },
+  "scolipede": {
+    "add": [
+      "leechlife",
+      "trailblaze"
+    ]
+  },
+  "wigglytuff": {
+    "add": [
+      "moonblast"
+    ]
+  },
+  "grapploct": {
+    "add": [
+      "machpunch"
+    ]
+  },
+  "indeedee#F": {
+    "add": [
+      "sing",
+      "terrainpulse"
+    ]
+  },
+  "emboar": {
+    "add": [
+      "slackoff"
+    ]
+  },
+  "beedrill": {
+    "add": [
+      "roost"
+    ]
+  },
+  "hydreigon": {
+    "add": [
+      "roost"
+    ]
+  },
+  "emolga": {
+    "add": [
+      "tailwind"
+    ]
+  },
+  "umbreon": {
+    "add": [
+      "wonderroom",
+      "playrough"
+    ]
+  },
+  "alakazam": {
+    "add": [
+      "psychup"
+    ]
+  },
+  "starmie": {
+    "add": [
+      "psychup"
+    ]
+  },
+  "mrmime": {
+    "add": [
+      "psychup"
+    ]
+  },
+  "mawile": {
+    "add": [
+      "psychup"
+    ]
+  },
+  "altaria": {
+    "add": [
+      "psychup"
+    ]
+  },
+  "castform": {
+    "add": [
+      "psychup"
+    ]
+  },
+  "absol": {
+    "add": [
+      "psychup"
+    ]
+  },
+  "roserade": {
+    "add": [
+      "psychup"
+    ]
+  },
+  "weavile": {
+    "add": [
+      "psychup"
+    ]
+  },
+  "liepard": {
+    "add": [
+      "psychup"
+    ]
+  },
+  "musharna": {
+    "add": [
+      "psychup"
+    ]
+  },
+  "audino": {
+    "add": [
+      "psychup"
+    ]
+  },
+  "cofagrigus": {
+    "add": [
+      "psychup"
+    ]
+  },
+  "slurpuff": {
+    "add": [
+      "psychup"
+    ]
+  },
+  "vaporeon": {
+    "add": [
+      "playrough"
+    ]
+  },
+  "jolteon": {
+    "add": [
+      "playrough"
+    ]
+  },
+  "flareon": {
+    "add": [
+      "playrough"
+    ]
+  },
+  "espeon": {
+    "add": [
+      "playrough"
+    ]
+  },
+  "leafeon": {
+    "add": [
+      "playrough"
+    ]
+  },
+  "glaceon": {
+    "add": [
+      "playrough"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "cobblemon.move.direclaw.desc": "A slicing move with a 30% chance to poison, paralyze, or put the target to sleep.",
+  "cobblemon.move.saltcure.desc": "The target loses 1/16 of its max HP at the end of each turn, or 1/8 if it is Water or Steel type.",
+  "cobblemon.move.freezedry.desc": "Super effective against Water types.",
+  "cobblemon.move.moonblast.desc": "Has a 10% chance to lower the target's Sp. Atk by 1 stage.",
+  "cobblemon.move.ironhead.desc": "Has a 20% chance to make the target flinch.",
+  "cobblemon.move.makeitrain.desc": "Lowers the user's Sp. Atk by 2 stages.",
+  "cobblemon.move.toxicthread.desc": "Poisons the target and lowers its Speed by 2 stages.",
+  "cobblemon.move.rockslide.desc": "Has a 20% chance to make the target flinch.",
+  "cobblemon.move.fakeout.desc": "Makes the target flinch. Can only be chosen on the user's first turn after switching in.",
+  "cobblemon.move.firstimpression.desc": "Can only be chosen on the user's first turn after switching in.",
+  "cobblemon.move.ragefist.desc": "Gains 50 power each time the user is hit, up to 350. Resets when the user switches out.",
+  "cobblemon.move.rest.desc": "The user fully restores HP and cures its status, then sleeps for 3 turns.",
+  "cobblemon.move.milkdrink.desc": "Restores half of the max HP of the user or an ally.",
+  "cobblemon.ability.unseenfist.desc": "Contact moves hit through protection for 25% of their damage.",
+  "cobblemon.ability.healer.desc": "Has a 50% chance to cure an ally's status condition at the end of each turn.",
+  "cobblemon.ability.runaway.desc": "The Pokémon can switch out even when it is trapped.",
+  "cobblemon.ability.flashfire.desc": "Immune to Fire moves. Being hit by one powers up its Fire moves, even after Mega Evolution.",
+  "cobblemon.ability.stalwart.desc": "Its moves cannot be redirected and hit through substitutes.",
+  "cobblemon.ability.toxicboost.desc": "Doubles the power of physical moves while the Pokémon is poisoned."
+}
